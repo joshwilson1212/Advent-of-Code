@@ -1,6 +1,5 @@
 import sys
 
-
 input = open(sys.argv[1])
 distance = 0
 for i in input:
